@@ -37,7 +37,7 @@
 | Browse movie catalogue
 |-
 | Precondition
-| The user must access the site.
+| No precondition required. Any user can access the movie catalogue.
 |-
 | Flow
 | 1. The user enters the movie catalogue section of the website.<br/>2. The system returns the list of stored movies.<br/>3. The user’s web browser receives the data and displays the movies in a list.
