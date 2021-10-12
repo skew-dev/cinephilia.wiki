@@ -21,7 +21,7 @@
 |4
 |The system creates the user account.
 |-
-|Postconditions
+!Postconditions
 |colspan="2"|The user account is now created and stored in the database. Also, the user is now logged in to the system and can now access gated actions, like writing a review or adding a new movie.
 |}
 
@@ -48,7 +48,7 @@
 |4
 |The system authenticates the user.
 |-
-|Postconditions
+!Postconditions
 |colspan="2"|The user is now logged in to the system and can now access gated actions, like writing a review or adding a new movie.
 |}
 
@@ -72,7 +72,7 @@
 |3
 |The user’s web browser receives the data and displays the movies in a list.
 |-
-|Postconditions
+!Postconditions
 |colspan="2"|The user is able to browse through the catalogue of movies and access each movie's respective reviews.
 |}
 
@@ -96,7 +96,7 @@
 |3
 |The user’s web browser receives the data and displays the reviews in a list.
 |-
-|Postconditions
+!Postconditions
 |colspan="2"|The user can navigate through the reviews from that particular movie.
 |}
 
@@ -123,6 +123,6 @@
 |4
 |The system receives the data and add the rating and review to its respective databases.
 |-
-|Postconditions
+!Postconditions
 |colspan="2"|The ratings and reviews are attributed to the user that created them. Also, they are publicly available on the movie's page.
 |}
