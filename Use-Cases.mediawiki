@@ -14,3 +14,37 @@
 | Exceptions
 | If the user enters an invalid email:<br/>1. The system validates the email and detects that it is invalid (not an email or email already exists).<br/>2. The system returns an INVALID EMAIL error.<br/>3. The webapp recognizes the error and displays the correct message to the user.<br/>If the user enters an invalid password:<br/>1. The system validates the password and detects that it is not secure.<br/>2. The system returns an INVALID PASSWORD error.<br/>3. The webapp recognizes the error and displays the “Password is invalid” message.
 |}
+
+{| class="wikitable"
+| Use Case
+| Login user
+|-
+| Precondition
+| The user must have an account.
+|-
+| Flow
+| 1. The user accesses the login form using the login button.<br/>2. The user inputs their correct credentials and submits the form.<br/>3. The system validates the received credentials.<br/>4. The system retrieves the account’s information from the authentication service.<br/>5. The system authenticates the user.
+|-
+|Postconditions
+| The user is now logged in to the system and can now access gated actions, like writing a review or adding a new movie.
+|-
+| Exceptions
+| If the user submits incorrect credentials in the login form.<br/>1. The system validates the received credentials.<br/>2. The system returns an INVALID CREDENTIALS error to the user.<br/>3. The webapp recognizes the error and displays the correct message to the user.
+|}
+
+{| class="wikitable"
+| Use Case
+| Browse movie catalogue
+|-
+| Precondition
+| The user must access the site.
+|-
+| Flow
+| 1. The user enters the movie catalogue section of the website.<br/>2. The system returns the list of stored movies.<br/>3. The user’s web browser receives the data and displays the movies in a list.
+|-
+| Postconditions
+| The user is able to browse through the catalogue of movies and access their respective reviews.
+|-
+| Exceptions
+| If there are no movies:<br/>1. The system returns a NO MOVIES message<br/>2. The webapp recognizes the error and displays a “No movies found” message to the user.
+|}
