@@ -1,2 +1,3 @@
 - 🏠 [Home](./Home)
-- 📋 [Requirements](./Requirements)
+- ✅ [Requirements](./Requirements)
+  * 📋 [Prioritization](./Prioritization-Technique)
