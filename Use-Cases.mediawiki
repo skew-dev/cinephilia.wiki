@@ -1,50 +1,128 @@
 {| class="wikitable"
-| Use Case
-| Register user account
+!Use Case
+|colspan="2"|Register user account
 |-
-| Precondition
-| The user must not have an account.
+!Precondition
+|colspan="2"|The user must not have an account.
 |-
-| Flow
-| 1. The user accesses the register form using the register button.<br/>2. The user inputs their desired email and password.<br/>3. The user submits the form to the system.<br/>4. The system validates the received data, it ensures that the email does not exist in the database.<br/>5. The system creates the account in the database.
+!rowspan="5"|Sequence
+|Step
+|Action
+|-
+|1
+|The user accesses the register form using the ''register'' button.
+|-
+|2
+|The user submits the form with the required information.
+|-
+|3
+|The system validates the received data, it ensures that the email does not exits in the database.
+|-
+|4
+|The system creates the user account.
 |-
 |Postconditions
-| The user account is now created and stored in the database. Also, the user is now logged in to the system and can now access gated actions, like writing a review or adding a new movie.
-|-
-| Exceptions
-| If the user enters an invalid email:<br/>1. The system validates the email and detects that it is invalid (not an email or email already exists).<br/>2. The system returns an INVALID EMAIL error.<br/>3. The webapp recognizes the error and displays the correct message to the user.<br/>If the user enters an invalid password:<br/>1. The system validates the password and detects that it is not secure.<br/>2. The system returns an INVALID PASSWORD error.<br/>3. The webapp recognizes the error and displays the “Password is invalid” message.
+|colspan="2"|The user account is now created and stored in the database. Also, the user is now logged in to the system and can now access gated actions, like writing a review or adding a new movie.
 |}
 
 {| class="wikitable"
-| Use Case
-| Login user
+!Use Case
+|colspan="2"|Login user
 |-
-| Precondition
-| The user must have an account.
+!Precondition
+|colspan="2"|The user must have a valid account.
 |-
-| Flow
-| 1. The user accesses the login form using the login button.<br/>2. The user inputs their correct credentials and submits the form.<br/>3. The system validates the received credentials.<br/>4. The system retrieves the account’s information from the authentication service.<br/>5. The system authenticates the user.
+!rowspan="5"|Sequence
+|Step
+|Action
+|-
+|1
+|The user accesses the the login form using the ''login'' button
+|-
+|2
+|The user inputs their account's credentials and submits the form.
+|-
+|3
+|The system validates the received credentials.
+|-
+|4
+|The system authenticates the user.
 |-
 |Postconditions
-| The user is now logged in to the system and can now access gated actions, like writing a review or adding a new movie.
-|-
-| Exceptions
-| If the user submits incorrect credentials in the login form.<br/>1. The system validates the received credentials.<br/>2. The system returns an INVALID CREDENTIALS error to the user.<br/>3. The webapp recognizes the error and displays the correct message to the user.
+|colspan="2"|The user is now logged in to the system and can now access gated actions, like writing a review or adding a new movie.
 |}
 
 {| class="wikitable"
-| Use Case
-| Browse movie catalogue
+!Use Case
+|colspan="2"|Browse movie catalogue
 |-
-| Precondition
-| No precondition required. Any user can access the movie catalogue.
+!Precondition
+|colspan="2"|Any user can perform this actions, no preconditions required.
 |-
-| Flow
-| 1. The user enters the movie catalogue section of the website.<br/>2. The system returns the list of stored movies.<br/>3. The user’s web browser receives the data and displays the movies in a list.
+!rowspan="4"|Sequence
+|Step
+|Action
 |-
-| Postconditions
-| The user is able to browse through the catalogue of movies and access their respective reviews.
+|1
+|The user enters the ''movie catalogue'' section of the website.
 |-
-| Exceptions
-| If there are no movies:<br/>1. The system returns a NO MOVIES message<br/>2. The webapp recognizes the error and displays a “No movies found” message to the user.
+|2
+|The system returns the list of stored movies.
+|-
+|3
+|The user’s web browser receives the data and displays the movies in a list.
+|-
+|Postconditions
+|colspan="2"|The user is able to browse through the catalogue of movies and access each movie's respective reviews.
+|}
+
+{| class="wikitable"
+!Use Case
+|colspan="2"|Browse reviews from a movie
+|-
+!Precondition
+|colspan="2"|Any user can perform this actions, no preconditions required.
+|-
+!rowspan="4"|Sequence
+|Step
+|Action
+|-
+|1
+|The user selects a movie from the movie catalogue.
+|-
+|2
+|The system returns the list of reviews from that movie.
+|-
+|3
+|The user’s web browser receives the data and displays the reviews in a list.
+|-
+|Postconditions
+|colspan="2"|The user can navigate through the reviews from that particular movie.
+|}
+
+{| class="wikitable"
+!Use Case
+|colspan="2"|Rate and review movie
+|-
+!Precondition
+|colspan="2"|The user must be logged in.
+|-
+!rowspan="5"|Sequence
+|Step
+|Action
+|-
+|1
+|The user selects a movie from the movie catalogue and clicks the ''review'' button.
+|-
+|2
+|The user is presented with a form where they must rate the movie. If they want, they can write a review for it.
+|-
+|3
+|The user submits the form.
+|-
+|4
+|The system receives the data and add the rating and review to its respective databases.
+|-
+|Postconditions
+|colspan="2"|The ratings and reviews are attributed to the user that created them. Also, they are publicly available on the movie's page.
 |}
