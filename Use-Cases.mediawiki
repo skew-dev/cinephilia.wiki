@@ -1,0 +1,16 @@
+{| class="wikitable"
+| Use Case
+| Register user account
+|-
+| Precondition
+| The user must not have an account.
+|-
+| Flow
+| 1. The user accesses the register form using the register button.<br/>2. The user inputs their desired email and password.<br/>3. The user submits the form to the system.<br/>4. The system validates the received data, it ensures that the email does not exist in the database.<br/>5. The system creates the account in the database.
+|-
+|Postconditions
+| The user account is now created and stored in the database. Also, the user is now logged in to the system and can now access gated actions, like writing a review or adding a new movie.
+|-
+| Exceptions
+| If the user enters an invalid email:<br/>1. The system validates the email and detects that it is invalid (not an email or email already exists).<br/>2. The system returns an INVALID EMAIL error.<br/>3. The webapp recognizes the error and displays the correct message to the user.<br/>If the user enters an invalid password:<br/>1. The system validates the password and detects that it is not secure.<br/>2. The system returns an INVALID PASSWORD error.<br/>3. The webapp recognizes the error and displays the “Password is invalid” message.
+|}
