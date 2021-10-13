@@ -1,7 +1,11 @@
-Welcome to the cinephilia wiki!
+Welcome to the Cinephilia wiki!
 
-Here you will find how we organized the project to give life to cinephilia.
-- ✅ [Requirements](./Requirements)
-  * 📋 [Prioritization](./Prioritization-Technique)
-- 🧍 [Use Cases](./Use-Cases)
-- 🏗 [C4 Model](./Level-2-C4-Model)
+## What's Cinephilia?
+Our project is focused on the creation of a RestAPI, which handles a dataset of movies with their respective attributes. The API will be private and will handle CRUD operations, these operations will be validated depending on the type of user, there will be two types of users: "Guest" and "Registered". The project will also have a frontend part that will consume the API, registered users must be able to make reviews of  movies. This in turn will allow us to validate the operations performed by the user from the frontend.
+
+## Table of Contents
+- Requirements
+  * [Functional Requirements](./Requirements#functional-requirements)
+  * [Prioritization](./Requirements#prioritization-technique)
+- [C4 Model](./Level-2-C4-Model)
+- [Use Cases](./Use-Cases)
