@@ -7,5 +7,8 @@ Our project is focused on the creation of a RestAPI, which handles a dataset of 
 - Requirements
   * [Functional Requirements](./Requirements#functional-requirements)
   * [Prioritization](./Requirements#prioritization-technique)
-- [C4 Model](./Level-2-C4-Model)
+- Diagrams
+  * [Level 2 C4 Model](./Diagrams#level-2-c4-model)
+  * [Use Case Diagram](./Diagrams#use-case-diagram)
+  * [Class Diagram](./Diagrams#class-diagram)
 - [Use Cases](./Use-Cases)
