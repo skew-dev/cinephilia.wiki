@@ -26,3 +26,5 @@ Our main users are those people who love watching movies, but most importantly, 
   * [Use Case Diagram](./Diagrams#use-case-diagram)
   * [Class Diagram](./Diagrams#class-diagram)
 - [Use Cases](./Use-Cases)
+- Roadmaps
+  * [DevOps](./DevOps-Notes)
