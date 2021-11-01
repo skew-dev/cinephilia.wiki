@@ -1,4 +1,4 @@
-## Team
+## Cinephilia
 * Manuel Antonio Cituk Martínez ([@Antonio-Cituk](https://github.com/Antonio-Cituk))
 * Jorge Teodoro Dawn Rodríguez ([@Teodoro-lab](https://github.com/Teodoro-lab))
 * Rodrigo Alejandro Castrejón Cervantes ([@rcastrejon](https://github.com/rcastrejon))
