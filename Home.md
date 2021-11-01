@@ -15,6 +15,9 @@ Our project is focused on the creation of a REST API, which handles a dataset of
 Our main users are those people who love watching movies, but most importantly, those who like talking about them and discussing them with their friends. We plan to provide a community where they can meet and interact with likeminded users, where they can share their thoughts on movies they like (or maybe the ones they dislike) or even find completely new movies they have never heard of.
 
 ## Table of Contents
+- Work Process
+  * [Methodology](./Work-Process#methodology)
+  * [Communication](./Work-Process#communication)
 - Requirements
   * [Functional Requirements](./Requirements#functional-requirements)
   * [Prioritization](./Requirements#prioritization-technique)
