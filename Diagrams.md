@@ -1,8 +1,8 @@
 ## Level 2 C4 Model
-![Level 2 C4 Model](https://i.ibb.co/m66KdYn/Use-Case-drawio.png)
+![Level 2 C4 Model](https://github.com/skew-dev/cinephilia/blob/main/resources/C4Model.png?raw=true)
 
 ## Use Case Diagram
-![Use Case](https://i.ibb.co/wpFF0F8/Movie-Front-End-Use-Case-Diagram-Final-drawio.png)
+![Use Case Diagram](https://github.com/skew-dev/cinephilia/blob/main/resources/UseCaseDiagram.png?raw=true)
 
 ## Class Diagram
-![Class Diagram](https://i.ibb.co/gdxFdqJ/Movie-Front-End-Use-Case-Diagram-Page-5-drawio.png)
+![Class Diagram](https://github.com/skew-dev/cinephilia/blob/main/resources/ClassDiagram.png?raw=true)
