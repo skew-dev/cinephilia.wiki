@@ -25,3 +25,4 @@ Our main users are those people who love watching movies, but most importantly, 
 - [Teamwork](./Teamwork)
 - Roadmaps
   * [DevOps](./DevOps-Notes)
+- [Video Presentation](https://youtu.be/lxIZ33rXu7E)
